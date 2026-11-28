@@ -24,6 +24,7 @@ name: Brahim Ben Najem
 role: M1 Computer Science student
 university: Université Paris Cité
 specialization: Intelligent Machine Vision (VMI)
+currently_learning: computer vision and machine learning
 contact: brahim.bennajem1@gmail.com
 ```
 
@@ -44,7 +45,15 @@ contact: brahim.bennajem1@gmail.com
 **Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,windows&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,idea,pycharm,linux,ubuntu,windows,docker,latex,blender,notion,obsidian&theme=dark&perline=14" />
+</p>
+
+**Currently learning: AI and Machine Vision**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=opencv,pytorch,sklearn&theme=dark" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" />
+  <img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" />
 </p>
 
 <p align="center">
