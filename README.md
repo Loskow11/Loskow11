@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/cyberpunk.gif" width="100%" />
+  <img src="./assets/cyberpunk.webp" width="100%" />
 </p>
 
 ## > whoami
