@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" />
-</p>
-
-<p align="center">
   <a href="https://github.com/Loskow11">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=800&color=39FF14&center=true&vCenter=true&width=600&lines=M1+Computer+Science+%40+Universit%C3%A9+Paris+Cit%C3%A9;Artificial+Intelligence+%26+Machine+Vision;S.T.T.T;Wake+up" />
   </a>
