@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110">
+  <style>
+    .w1{animation:drift 9s ease-in-out infinite alternate}
+    .w2{animation:drift 12s ease-in-out infinite alternate-reverse}
+    @keyframes drift{from{transform:translateX(-60px)}to{transform:translateX(0)}}
+  </style>
+  <g class="w2" opacity="0.35">
+    <path d="M-60 40 C 140 70 300 10 520 35 S 880 70 1080 40 S 1260 25 1300 35 V110 H-60 Z" fill="#39ff14"/>
+  </g>
+  <g class="w1">
+    <path d="M-60 60 C 160 85 340 35 560 58 S 920 85 1120 60 S 1280 50 1300 55 V110 H-60 Z" fill="#003b00"/>
+  </g>
+</svg>

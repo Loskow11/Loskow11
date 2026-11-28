@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:003b00,100:39ff14&height=200&section=header&text=Brahim%20Ben%20Najem&fontSize=48&fontColor=39ff14&animation=fadeIn&stroke=39ff14&strokeWidth=1&desc=AI%20%26%20Computer%20Vision&descSize=18&descAlignY=72&fontAlignY=42" />
+  <img src="./assets/header.svg" width="100%" />
 </p>
 
 <p align="center">
@@ -57,5 +57,5 @@ contact: brahim.bennajem1@gmail.com
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:39ff14,50:003b00,100:000000&height=120&section=footer&animation=twinkling" />
+  <img src="./assets/footer.svg" width="100%" />
 </p>
